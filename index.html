@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,49 +13,49 @@
 
     <!-- ================= NAVBAR ================= -->
 
-    <nav>
+    <header class="navbar">
 
         <div class="logo">
             MEDIA CLUB
         </div>
 
-        <div class="nav-links">
-            <a href="#">Home</a>
+        <nav>
+            <a href="#home">Home</a>
             <a href="#events">Events</a>
-            <a href="#photos">Gallery</a>
+            <a href="#gallery">Gallery</a>
             <a href="#reels">Reels</a>
-            <a href="#stories">Blog</a>
+            <a href="#blog">Blog</a>
             <a href="#about">About</a>
-        </div>
+        </nav>
 
-    </nav>
+    </header>
 
 
-    <!-- ================= HERO ================= -->
+    <!-- ================= HERO / HOME ================= -->
 
-    <section class="hero" id="events">
+    <section id="home" class="hero">
+
+        <div class="hero-overlay"></div>
 
         <div class="hero-content">
 
-            <p class="small-title">
-                MEDIA CLUB PRESENTS
-            </p>
+            <p class="eyebrow">MEDIA CLUB PRESENTS</p>
 
             <h1>
-                BOLLYWOOD<br>
+                BOLLYWOOD
                 <span>DAY</span>
             </h1>
 
-            <p class="hero-description">
+            <p class="tagline">
                 Lights. Camera. College memories.
             </p>
 
-            <p class="event-date">
+            <p class="date">
                 26 SEPTEMBER
             </p>
 
-            <a href="#photos" class="hero-button">
-                EXPLORE EVENT
+            <a href="#events" class="primary-btn">
+                Explore Event
             </a>
 
         </div>
@@ -64,89 +63,224 @@
     </section>
 
 
-    <!-- ================= LATEST PHOTOS ================= -->
+    <!-- ================= EVENTS ================= -->
 
-    <section class="photos-section" id="photos">
+    <section id="events" class="section events-section">
 
-        <p class="section-label">
-            CAPTURED MOMENTS
-        </p>
+        <div class="section-heading">
 
-        <h2>
-            Latest Photos
-        </h2>
+            <p class="small-title">THE BIG EVENT</p>
 
-        <p class="section-description">
-            A glimpse of the moments captured by our Media Club.
-        </p>
+            <h2>
+                Bollywood Day
+            </h2>
 
-        <div class="photo-grid">
+            <p>
+                A day filled with cinema, creativity, costumes,
+                music and unforgettable college memories.
+            </p>
 
-            <div class="photo-card">
-                <img
-                    src="images/photo1.png"
-                    alt="Media Club Bollywood Day photo">
+        </div>
+
+
+        <div class="event-grid">
+
+            <div class="event-card">
+
+                <div class="event-number">
+                    01
+                </div>
+
+                <h3>
+                    Dress Like Bollywood
+                </h3>
+
+                <p>
+                    Bring your favourite Bollywood character
+                    to life with your most iconic look.
+                </p>
+
             </div>
 
-            <div class="photo-card">
-                <img
-                    src="images/photo2.png"
-                    alt="Media Club Bollywood Day photo">
+
+            <div class="event-card featured-event">
+
+                <div class="event-number">
+                    02
+                </div>
+
+                <h3>
+                    Capture The Moments
+                </h3>
+
+                <p>
+                    The Media Club will capture the best
+                    moments, performances and memories of the day.
+                </p>
+
             </div>
 
-            <div class="photo-card">
-                <img
-                    src="images/photo3.png"
-                    alt="Media Club Bollywood Day photo">
-            </div>
 
-            <div class="photo-card">
-                <img
-                    src="images/photo4.png"
-                    alt="Media Club Bollywood Day photo">
+            <div class="event-card">
+
+                <div class="event-number">
+                    03
+                </div>
+
+                <h3>
+                    Lights. Camera. Action.
+                </h3>
+
+                <p>
+                    Music, performances, reels and stories
+                    come together for one cinematic celebration.
+                </p>
+
             </div>
 
         </div>
 
-        <a href="#" class="red-button">
-            VIEW ALL PHOTOS
-        </a>
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <section id="gallery" class="section gallery-section">
+
+        <div class="section-heading">
+
+            <p class="small-title">
+                THROUGH OUR LENS
+            </p>
+
+            <h2>
+                Latest Photos
+            </h2>
+
+            <p>
+                A glimpse of the people and moments
+                captured by the Media Club.
+            </p>
+
+        </div>
+
+
+        <div class="photo-grid">
+
+            <div class="photo-card">
+                <img src="images/photo1.png" alt="Media Club event">
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo2.png" alt="Media Club photography">
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo3.png" alt="College event">
+            </div>
+
+            <div class="photo-card">
+                <img src="images/photo4.png" alt="Media Club memories">
+            </div>
+
+        </div>
+
+
+        <div class="center-button">
+
+            <a href="#gallery" class="secondary-btn">
+                VIEW ALL PHOTOS
+            </a>
+
+        </div>
 
     </section>
 
 
     <!-- ================= REELS ================= -->
 
-    <section class="reels-section" id="reels">
+    <section id="reels" class="section dark-section">
 
-        <p class="section-label yellow">
-            SHORT FORM
-        </p>
+        <div class="section-heading light-heading">
 
-        <h2>
-            Reels
-        </h2>
+            <p class="small-title">
+                SHORT STORIES
+            </p>
 
-        <p class="section-description">
-            Relive the energy, moments and madness.
-        </p>
+            <h2>
+                Reels
+            </h2>
 
-        <div class="reels-grid">
+            <p>
+                Quick moments. Big memories.
+            </p>
 
-            <div class="reel-card">
-                <div class="play-button">▶</div>
-                <p>Bollywood Day Highlights</p>
-            </div>
+        </div>
 
-            <div class="reel-card">
-                <div class="play-button">▶</div>
-                <p>Best Dressed Moments</p>
-            </div>
 
-            <div class="reel-card">
-                <div class="play-button">▶</div>
-                <p>Behind The Scenes</p>
-            </div>
+        <div class="reel-grid">
+
+            <a href="#" class="reel-card">
+
+                <div class="reel-image reel-one">
+                    <span class="play-button">▶</span>
+                </div>
+
+                <div class="reel-info">
+
+                    <h3>
+                        Bollywood Day Highlights
+                    </h3>
+
+                    <p>
+                        Watch the best moments from the day.
+                    </p>
+
+                </div>
+
+            </a>
+
+
+            <a href="#" class="reel-card">
+
+                <div class="reel-image reel-two">
+                    <span class="play-button">▶</span>
+                </div>
+
+                <div class="reel-info">
+
+                    <h3>
+                        Best Dressed Moments
+                    </h3>
+
+                    <p>
+                        The most iconic Bollywood looks.
+                    </p>
+
+                </div>
+
+            </a>
+
+
+            <a href="#" class="reel-card">
+
+                <div class="reel-image reel-three">
+                    <span class="play-button">▶</span>
+                </div>
+
+                <div class="reel-info">
+
+                    <h3>
+                        Behind The Scenes
+                    </h3>
+
+                    <p>
+                        See what happens behind the camera.
+                    </p>
+
+                </div>
+
+            </a>
 
         </div>
 
@@ -155,121 +289,129 @@
 
     <!-- ================= FEATURED VIDEO ================= -->
 
-    <section class="video-section">
+    <section class="section video-section">
 
-        <p class="section-label">
-            FEATURED VIDEO
-        </p>
+        <div class="video-container">
 
-        <h2>
-            Watch The Story
-        </h2>
+            <div class="video-text">
 
-        <div class="video-box">
+                <p class="small-title">
+                    FEATURED VIDEO
+                </p>
 
-            <div class="play-button">
-                ▶
+                <h2>
+                    Watch The Story
+                </h2>
+
+                <p>
+                    Bollywood Day — The Full Story
+                </p>
+
+            </div>
+
+
+            <div class="video-placeholder">
+
+                <div class="big-play">
+                    ▶
+                </div>
+
+                <p>
+                    Bollywood Day — The Full Story
+                </p>
+
             </div>
 
         </div>
 
-        <h3>
-            Bollywood Day — The Full Story
-        </h3>
-
-        <p>
-            Watch the highlights and relive the best moments
-            from the event.
-        </p>
-
     </section>
 
 
-    <!-- ================= STORIES & BLOGS ================= -->
+    <!-- ================= BLOG ================= -->
 
-    <section class="stories-section" id="stories">
+    <section id="blog" class="section blog-section">
 
-        <p class="section-label">
-            FROM THE CLUB
-        </p>
+        <div class="section-heading">
 
-        <h2>
-            Stories & Blogs
-        </h2>
+            <p class="small-title">
+                STORIES FROM THE CLUB
+            </p>
+
+            <h2>
+                Stories & Blogs
+            </h2>
+
+            <p>
+                Behind every photograph is a story.
+            </p>
+
+        </div>
+
 
         <div class="blog-grid">
 
             <article class="blog-card">
 
-                <div class="blog-image">
-                    PHOTO
+                <div class="blog-number">
+                    01
                 </div>
 
-                <div class="blog-content">
+                <h3>
+                    The Story Behind Bollywood Day
+                </h3>
 
-                    <small>
-                        BEHIND THE CAMERA
-                    </small>
+                <p>
+                    How an idea turned into a celebration
+                    of cinema and college memories.
+                </p>
 
-                    <h3>
-                        The Story Behind Bollywood Day
-                    </h3>
-
-                    <a href="#">
-                        READ STORY →
-                    </a>
-
-                </div>
+                <a href="#blog">
+                    Read Story →
+                </a>
 
             </article>
 
 
             <article class="blog-card">
 
-                <div class="blog-image">
-                    PHOTO
+                <div class="blog-number">
+                    02
                 </div>
 
-                <div class="blog-content">
+                <h3>
+                    What Happens Behind The Scenes?
+                </h3>
 
-                    <small>
-                        MEDIA CLUB
-                    </small>
+                <p>
+                    Cameras, editing, teamwork and everything
+                    that happens before the final story.
+                </p>
 
-                    <h3>
-                        What Happens Behind The Scenes?
-                    </h3>
-
-                    <a href="#">
-                        READ STORY →
-                    </a>
-
-                </div>
+                <a href="#blog">
+                    Read Story →
+                </a>
 
             </article>
 
 
             <article class="blog-card">
 
-                <div class="blog-image">
-                    PHOTO
+                <div class="blog-number">
+                    03
                 </div>
 
-                <div class="blog-content">
+                <h3>
+                    Capturing College Memories
+                </h3>
 
-                    <small>
-                        PHOTOGRAPHY
-                    </small>
+                <p>
+                    Why photographs and videos become
+                    memories we keep forever.
+                </p>
 
-                    <h3>
-                        Capturing College Memories
-                    </h3>
-
-                    <a href="#">
-                        READ STORY →
-                    </a>
-
-                </div>
+                <a href="#blog">
+                    Read Story →
+                </a>
 
             </article>
 
@@ -280,43 +422,82 @@
 
     <!-- ================= ABOUT ================= -->
 
-    <section class="about-section" id="about">
+    <section id="about" class="section about-section">
 
-        <p class="section-label">
-            WHO WE ARE
-        </p>
+        <div class="about-content">
 
-        <h2>
-            About The Media Club
-        </h2>
+            <div class="about-text">
 
-        <p>
-            We capture the people, moments and stories
-            that make college life unforgettable.
-        </p>
+                <p class="small-title">
+                    WHO WE ARE
+                </p>
 
-        <a href="#" class="red-button">
-            MEET THE CLUB
-        </a>
+                <h2>
+                    About The
+                    <span>Media Club</span>
+                </h2>
+
+                <p>
+                    The Media Club is where creativity meets
+                    storytelling. We capture campus life through
+                    photography, videography, reels and design.
+                </p>
+
+                <p>
+                    From the first shot to the final edit,
+                    we turn college moments into stories worth
+                    remembering.
+                </p>
+
+            </div>
+
+
+            <div class="about-box">
+
+                <div class="film-symbol">
+                    🎬
+                </div>
+
+                <h3>
+                    CREATE.
+                    CAPTURE.
+                    REMEMBER.
+                </h3>
+
+                <p>
+                    Media Club
+                </p>
+
+            </div>
+
+        </div>
 
     </section>
 
 
-    <!-- ================= JOIN THE CLUB ================= -->
+    <!-- ================= JOIN CLUB ================= -->
 
     <section class="join-section">
 
-        <h2>
-            Be Part Of The Story
-        </h2>
+        <div class="join-content">
 
-        <p>
-            Join the Media Club and create the next memory.
-        </p>
+            <p class="small-title">
+                WANT TO BE PART OF THE STORY?
+            </p>
 
-        <a href="#" class="yellow-button">
-            JOIN THE CLUB
-        </a>
+            <h2>
+                Join The Club
+            </h2>
+
+            <p>
+                Shoot. Edit. Create. Tell stories.
+            </p>
+
+            <a href="#" class="primary-btn">
+                JOIN THE CLUB
+            </a>
+
+        </div>
 
     </section>
 
@@ -325,23 +506,55 @@
 
     <footer>
 
-        <h3>
-            MEDIA CLUB
-        </h3>
+        <div class="footer-main">
 
-        <p>
-            Capturing moments. Telling stories.
-        </p>
+            <div class="footer-brand">
 
-        <div class="footer-links">
-            Instagram &nbsp; | &nbsp;
-            YouTube &nbsp; | &nbsp;
-            Contact
+                <h3>
+                    MEDIA CLUB
+                </h3>
+
+                <p>
+                    Lights. Camera. College memories.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#events">Events</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reels">Reels</a>
+                <a href="#blog">Blog</a>
+                <a href="#about">About</a>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">Contact</a>
+
+            </div>
+
         </div>
 
-        <small>
-            © 2026 Media Club
-        </small>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Media Club. All Rights Reserved.
+            </p>
+
+            <p>
+                BOLLYWOOD DAY · 26 SEPTEMBER
+            </p>
+
+        </div>
 
     </footer>
 
